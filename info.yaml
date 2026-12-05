@@ -2,7 +2,7 @@
 project:
   title:        "Controlador de displays de 8 digitos (SPI)"      # Project title
   author:       "Luis Angel Fierro Luna, Rafael Enrique García Muñoz"      # Your name
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  discord:      "own_luis"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Drives up to 8 seven-segment digits by multiplexing, controlled over a MAX7219-style serial port"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     10000000       # Clock frequency in Hz (or 0 if not applicable)
