@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: © 2026 LuisAngelFierro
 # SPDX-License-Identifier: Apache-2.0
-"""Cycle-exact Python model of tt_um_luisangelfierro_display8.
+"""Cycle-exact Python model of tt_um_luisangelfierro_display8_itap.
 
 step(ui_in) advances one clock edge with the given inputs and returns the
 registered outputs (uo_out, uio_out) right after that edge, exactly like the

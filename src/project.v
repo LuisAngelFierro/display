@@ -29,7 +29,7 @@
 
 `default_nettype none
 
-module tt_um_luisangelfierro_display8 (
+module tt_um_luisangelfierro_display8_itap (
     input  wire [7:0] ui_in,    // Dedicated inputs
     output wire [7:0] uo_out,   // Dedicated outputs
     input  wire [7:0] uio_in,   // IOs: Input path
